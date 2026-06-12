@@ -1,145 +1,63 @@
 import pandas as pd
-import joblib
-
-from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import OneHotEncoder
-from sklearn.compose import ColumnTransformer
-from sklearn.pipeline import Pipeline
-
 from sklearn.ensemble import RandomForestRegressor
+from sklearn.compose import ColumnTransformer
+from sklearn.preprocessing import OneHotEncoder
+from sklearn.pipeline import Pipeline
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
+import joblib
+import os
 
-from sklearn.metrics import (
-    mean_absolute_error,
-    mean_squared_error,
-    r2_score
-)
+def train_model():
+    print("Loading dataset...")
+    base_dir = os.path.dirname(__file__)
+    data_path = os.path.join(base_dir, "logistics_eta_dataset.csv")
+    
+    if not os.path.exists(data_path):
+        print(f"Dataset not found at {data_path}")
+        return
 
-# ==========================
-# LOAD DATASET
-# ==========================
+    df = pd.read_csv(data_path)
 
-df = pd.read_csv("logistics_eta_dataset.csv")
+    # Features and target
+    X = df.drop(columns=["actual_eta"])
+    y = df["actual_eta"]
 
-print("Dataset Shape:", df.shape)
+    # Define categorical features for encoding
+    categorical_features = ["vehicle_type", "traffic_level", "area_type"]
+    
+    preprocessor = ColumnTransformer(
+        transformers=[
+            ("cat", OneHotEncoder(handle_unknown="ignore"), categorical_features)
+        ],
+        remainder="passthrough"
+    )
 
-# ==========================
-# FEATURES & TARGET
-# ==========================
+    # Define the model pipeline
+    model = Pipeline(steps=[
+        ("preprocessor", preprocessor),
+        ("regressor", RandomForestRegressor(n_estimators=300, max_depth=12, min_samples_split=2, min_samples_leaf=1, random_state=42))
+    ])
 
-X = df.drop("completion_time_minutes", axis=1)
+    print("Splitting data...")
+    X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
-y = df["completion_time_minutes"]
+    print("Training model...")
+    model.fit(X_train, y_train)
 
-# ==========================
-# CATEGORICAL COLUMNS
-# ==========================
+    print("Evaluating model...")
+    y_pred = model.predict(X_test)
+    mae = mean_absolute_error(y_test, y_pred)
+    mse = mean_squared_error(y_test, y_pred)
+    rmse = mse ** 0.5
+    r2 = r2_score(y_test, y_pred)
 
-categorical_features = [
-    "traffic_level",
-    "area_type"
-]
+    print(f"Metrics -> MAE: {mae:.2f}, RMSE: {rmse:.2f}, R²: {r2:.2f}")
 
-# ==========================
-# PREPROCESSOR
-# ==========================
+    # Save model
+    model_path = os.path.join(base_dir, "eta_model.pkl")
+    joblib.dump(model, model_path)
+    print(f"Model saved to {model_path}")
 
-preprocessor = ColumnTransformer(
-    transformers=[
-        (
-            "cat",
-            OneHotEncoder(handle_unknown="ignore"),
-            categorical_features
-        )
-    ],
-    remainder="passthrough"
-)
-
-# ==========================
-# MODEL
-# ==========================
-
-model = RandomForestRegressor(
-    n_estimators=300,
-    max_depth=12,
-    min_samples_split=8,
-    min_samples_leaf=4,
-    random_state=42,
-    n_jobs=-1
-)
-
-# ==========================
-# PIPELINE
-# ==========================
-
-pipeline = Pipeline([
-    ("preprocessor", preprocessor),
-    ("model", model)
-])
-
-# ==========================
-# TRAIN TEST SPLIT
-# ==========================
-
-X_train, X_test, y_train, y_test = train_test_split(
-    X,
-    y,
-    test_size=0.20,
-    random_state=42
-)
-
-# ==========================
-# TRAIN
-# ==========================
-
-print("\nTraining Started...\n")
-
-pipeline.fit(X_train, y_train)
-
-print("Training Completed\n")
-
-# ==========================
-# PREDICTIONS
-# ==========================
-
-predictions = pipeline.predict(X_test)
-
-# ==========================
-# EVALUATION
-# ==========================
-
-mae = mean_absolute_error(
-    y_test,
-    predictions
-)
-
-rmse = mean_squared_error(
-    y_test,
-    predictions,
-    squared=False
-)
-
-r2 = r2_score(
-    y_test,
-    predictions
-)
-
-print("========== MODEL RESULTS ==========")
-
-print(f"MAE  : {mae:.2f} minutes")
-
-print(f"RMSE : {rmse:.2f} minutes")
-
-print(f"R²   : {r2:.4f}")
-
-print("===================================")
-
-# ==========================
-# SAVE MODEL
-# ==========================
-
-joblib.dump(
-    pipeline,
-    "eta_model.pkl"
-)
-
-print("\nModel saved as eta_model.pkl")
+if __name__ == "__main__":
+    train_model()

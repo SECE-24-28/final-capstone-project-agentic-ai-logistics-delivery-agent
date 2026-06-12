@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+scikit-learn
+joblib
+pandas
+streamlit
+folium
+streamlit-folium
+plotly

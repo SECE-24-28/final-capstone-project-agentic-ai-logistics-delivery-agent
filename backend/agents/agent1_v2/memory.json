@@ -1,0 +1,876 @@
+{
+    "D001": {
+        "historical_distances": [
+            9.11,
+            9.11,
+            9.11
+        ],
+        "strategies": [
+            {
+                "distance_km": 9.11,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes",
+                        "rebalance",
+                        "validate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 9.11,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 9.11,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 2.37
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 2.37
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 2.37
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 2.37
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "rebalance",
+                        "assign_orders",
+                        "validate_routes",
+                        "generate_routes",
+                        "cluster_orders"
+                    ]
+                },
+                "distance_km": 2.37
+            }
+        ],
+        "distances": [
+            2.37,
+            2.37,
+            2.37,
+            2.37,
+            2.37
+        ]
+    },
+    "D002": {
+        "historical_distances": [
+            10.97,
+            10.97,
+            10.97
+        ],
+        "strategies": [
+            {
+                "distance_km": 10.97,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes",
+                        "rebalance",
+                        "validate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 10.97,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 10.97,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            }
+        ]
+    },
+    "D003": {
+        "historical_distances": [
+            8.8,
+            8.8,
+            8.8
+        ],
+        "strategies": [
+            {
+                "distance_km": 8.8,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes",
+                        "rebalance",
+                        "validate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 8.8,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 8.8,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 3.98
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 3.98
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 3.98
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 3.98
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "rebalance",
+                        "assign_orders",
+                        "validate_routes",
+                        "generate_routes",
+                        "cluster_orders"
+                    ]
+                },
+                "distance_km": 3.98
+            }
+        ],
+        "distances": [
+            3.98,
+            3.98,
+            3.98,
+            3.98,
+            3.98
+        ]
+    },
+    "D004": {
+        "historical_distances": [
+            8.8,
+            7.12,
+            7.12
+        ],
+        "strategies": [
+            {
+                "distance_km": 7.12,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 7.12,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 8.8,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes",
+                        "rebalance",
+                        "validate_routes"
+                    ]
+                }
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 1.23
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 1.23
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "rebalance",
+                        "assign_orders",
+                        "validate_routes",
+                        "generate_routes",
+                        "cluster_orders"
+                    ]
+                },
+                "distance_km": 1.23
+            }
+        ],
+        "distances": [
+            1.23,
+            1.23,
+            1.23
+        ]
+    },
+    "D005": {
+        "historical_distances": [
+            0.0,
+            17.12,
+            17.12
+        ],
+        "strategies": [
+            {
+                "distance_km": 0.0,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes",
+                        "rebalance",
+                        "validate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 17.12,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 17.12,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 7.69
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 7.69
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 7.69
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 7.69
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "rebalance",
+                        "assign_orders",
+                        "validate_routes",
+                        "generate_routes",
+                        "cluster_orders"
+                    ]
+                },
+                "distance_km": 7.69
+            }
+        ],
+        "distances": [
+            7.69,
+            7.69,
+            7.69,
+            7.69,
+            7.69
+        ]
+    },
+    "D006": {
+        "historical_distances": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "strategies": [
+            {
+                "distance_km": 0.0,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes",
+                        "rebalance",
+                        "validate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 0.0,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 0.0,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            }
+        ]
+    },
+    "D007": {
+        "historical_distances": [
+            5.07,
+            5.07,
+            5.07
+        ],
+        "strategies": [
+            {
+                "distance_km": 5.07,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes",
+                        "rebalance",
+                        "validate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 5.07,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 5.07,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 18.93
+            },
+            {
+                "plan": {
+                    "objective": [
+                        "maximize_high_priority_success",
+                        "minimize_total_distance",
+                        "balance_driver_workload",
+                        "respect_driver_capacity",
+                        "minimize_late_deliveries"
+                    ],
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "priority_first",
+                    "steps": [
+                        "cluster_orders",
+                        "assign_orders",
+                        "generate_routes",
+                        "validate_routes"
+                    ]
+                },
+                "distance_km": 18.93
+            }
+        ],
+        "distances": [
+            18.93,
+            18.93
+        ]
+    },
+    "D008": {
+        "historical_distances": [
+            10.69,
+            10.69,
+            10.69
+        ],
+        "strategies": [
+            {
+                "distance_km": 10.69,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes",
+                        "rebalance",
+                        "validate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 10.69,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 10.69,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            }
+        ]
+    },
+    "D009": {
+        "historical_distances": [
+            6.45,
+            6.45,
+            6.45
+        ],
+        "strategies": [
+            {
+                "distance_km": 6.45,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes",
+                        "rebalance",
+                        "validate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 6.45,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 6.45,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            }
+        ]
+    },
+    "D010": {
+        "historical_distances": [
+            10.74,
+            10.74,
+            10.74
+        ],
+        "strategies": [
+            {
+                "distance_km": 10.74,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes",
+                        "rebalance",
+                        "validate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 10.74,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            },
+            {
+                "distance_km": 10.74,
+                "plan": {
+                    "assignment_strategy": "priority_first",
+                    "routing_strategy": "nearest_neighbor",
+                    "steps": [
+                        "assign_orders",
+                        "generate_routes"
+                    ]
+                }
+            }
+        ]
+    }
+}
